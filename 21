@@ -1,0 +1,15 @@
+import BottomActionBar from "./components/BottomActionBar";
+
+function App() {
+  return <BottomActionBar />;
+}
+
+export default App;
+
+
+import React from "react";
+import U21 from "./pages/U21";
+
+export default function App() {
+  return <U21 />;
+}

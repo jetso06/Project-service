@@ -1,0 +1,18 @@
+import React from "react";
+import BookingReceipt from "./components/BookingReceipt";
+
+function App() {
+  return (
+    <div
+      style={{
+        background: "#e5e5e5",
+        minHeight: "100vh",
+        padding: "20px",
+      }}
+    >
+      <BookingReceipt />
+    </div>
+  );
+}
+
+export default App;

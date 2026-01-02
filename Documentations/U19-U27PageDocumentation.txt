@@ -1,0 +1,206 @@
+PROJECT: SERVICE CONNECT – PAGE DOCUMENTATION
+=============================================
+
+--------------------------------------------------
+PAGE: U19 – BOOKINGS LIST
+--------------------------------------------------
+Purpose:
+Displays all service bookings made by the user, categorized by their current status.
+
+Key Features:
+- Header with back arrow, search, and filter options
+- Two booking card variants:
+  1. Waiting (awaiting provider response)
+  2. Scheduled (confirmed booking)
+- Visual status indicator using colored left strip
+- Action buttons depending on booking state
+- Bottom navigation bar for app-wide navigation
+
+Data Stored / Displayed:
+- Booking ID
+- Service name
+- Customer name
+- Booking status (Waiting / Scheduled)
+- Date and time
+- Payment amount (for scheduled bookings)
+- Additional requirements (if any)
+
+--------------------------------------------------
+PAGE: U20 – BOOKING DETAILS
+--------------------------------------------------
+Purpose:
+Shows full details of a selected booking, including service description, schedule, invoice, and rescheduling options.
+
+Key Features:
+- Header with back, search, and filter icons
+- Provider profile card with service information
+- Editable title and description fields
+- Image / video upload placeholders
+- Availability section (date and time)
+- Appointment rescheduling button
+- Invoice table with grand total
+- Additional requirements list
+- Final payment action button
+
+Data Stored / Displayed:
+- Provider name and service category
+- Booking ID
+- Service title and description
+- Uploaded images/videos
+- Availability date and time
+- Invoice items (description, quantity, price)
+- Total amount
+- Terms and conditions
+- Additional requirements
+
+--------------------------------------------------
+PAGE: U21 – PAYMENT METHODS
+--------------------------------------------------
+Purpose:
+Allows the user to select a payment method before proceeding with payment.
+
+Key Features:
+- Header with back arrow and title
+- Service summary card
+- Payment method selection (radio buttons)
+- Call-to-action payment button
+
+Data Stored / Displayed:
+- Selected payment method
+- Service name
+- Payment amount
+- User’s payment preference
+
+--------------------------------------------------
+PAGE: U21B – SAVED CARDS / PAYMENT CARDS
+--------------------------------------------------
+Purpose:
+Displays saved payment cards and allows adding a new card.
+
+Key Features:
+- Header (Component 4)
+- Card list component (Component 30)
+- Add New Card button fixed at bottom
+- Fully responsive layout across devices
+
+Data Stored / Displayed:
+- Card type (Visa/MasterCard)
+- Masked card number
+- Expiry date
+- Default payment card flag
+
+--------------------------------------------------
+PAGE: U22 – SUCCESS / CONFIRMATION SCREEN
+--------------------------------------------------
+Purpose:
+Confirms successful completion of an action such as payment or booking.
+
+Key Features:
+- Alert modal component
+- Success illustration / image
+- Confirmation message
+- E-receipt button
+- Hyperlinked navigation text (e.g., Go to Home)
+
+Data Stored / Displayed:
+- Transaction status
+- Receipt reference
+- Navigation destination
+
+--------------------------------------------------
+PAGE: U23 – BOOKING SUMMARY
+--------------------------------------------------
+Purpose:
+Provides a summarized view of booking information before or after confirmation.
+
+Key Features:
+- Header (Component 4)
+- Summary card component
+- Consistent typography and spacing
+- White background overriding global app background
+
+Data Stored / Displayed:
+- Booking summary details
+- Service name
+- Scheduled date and time
+- Charges overview
+
+--------------------------------------------------
+PAGE: U24 – MENU OVERLAY / OPTIONS PANEL
+--------------------------------------------------
+Purpose:
+Displays additional options when the menu icon is clicked.
+
+Key Features:
+- Slide-in / overlay menu component
+- Quick navigation links
+- Secondary actions
+
+Data Stored / Displayed:
+- Menu options
+- Navigation targets
+
+--------------------------------------------------
+PAGE: U25 – COURSE DETAILS / ENROLLMENT
+--------------------------------------------------
+Purpose:
+Displays course information and allows the user to enroll.
+
+Key Features:
+- Header (Component 4)
+- Course item component
+- Review / confirmation section (Component 33)
+- Enroll button fixed at bottom
+
+Data Stored / Displayed:
+- Course title
+- Course description
+- Price
+- Enrollment status
+
+--------------------------------------------------
+PAGE: U26 – REVIEWS & RATINGS
+--------------------------------------------------
+Purpose:
+Shows user reviews and allows writing a new review.
+
+Components:
+- Component 34: Review filter (Excellent / Good / Average)
+- Component 35: Reviews list + sticky "Write a Review" button
+
+Key Features:
+- Filter reviews by rating
+- Scrollable review list
+- Sticky bottom action button
+
+Data Stored / Displayed:
+- Reviewer name
+- Rating
+- Review text
+- Review date
+
+--------------------------------------------------
+PAGE: U27 – ACTIVE JOBS / PAYMENTS
+--------------------------------------------------
+Purpose:
+Displays ongoing or completed jobs with payment-related actions.
+
+Components:
+- Component 36: Toggle (Ongoing / Completed)
+- Component 37: Job card (variant of BookingCard)
+
+Key Features:
+- Status toggle
+- Job cards with Active status
+- Green "Complete Payment" button
+- Bottom navigation bar
+
+Data Stored / Displayed:
+- Job status (Active / Completed)
+- Service details
+- Payment state
+- Scheduled date and time
+
+--------------------------------------------------
+END OF DOCUMENT
+--------------------------------------------------

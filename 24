@@ -1,0 +1,21 @@
+import React from "react";
+import ServiceRequest from "./components/ServiceRequest";
+
+function App() {
+  return (
+    <div
+      style={{
+        background: "#e6e8ef",
+        minHeight: "100vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        padding: "30px",
+      }}
+    >
+      <ServiceRequest />
+    </div>
+  );
+}
+
+export default App;

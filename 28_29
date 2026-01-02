@@ -1,0 +1,7 @@
+import PaymentSelection from "./components/PaymentSelection";
+
+function App() {
+  return <PaymentSelection />;
+}
+
+export default App;

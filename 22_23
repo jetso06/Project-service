@@ -1,0 +1,21 @@
+import React from "react";
+import FilterSidebar from "./components/FilterSidebar";
+
+function App() {
+  return (
+    <div
+      style={{
+        background: "#f4f6fb",
+        minHeight: "100vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        padding: "30px",
+      }}
+    >
+      <FilterSidebar />
+    </div>
+  );
+}
+
+export default App;
